@@ -88,3 +88,5 @@ If you want prompts tailored to your exact fandom, ship, or OC world:
 ## License
 
 Prompts in this repository are free to use for personal, non-commercial fanfiction, roleplay, and original writing.
+
+Prefer a downloadable PDF? Grab the free pack on [Gumroad](https://zkite.gumroad.com/l/uadyu).
