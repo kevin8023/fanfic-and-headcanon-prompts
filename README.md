@@ -4,6 +4,8 @@ A curated, SFW (General / Teen) collection of copyable writing prompts, characte
 
 Every prompt below is free to copy, remix, and adapt for AO3, Wattpad, Tumblr, or original fiction.
 
+**Ten-minute exercise:** [One object, two points of view](two-points-of-view.md) pairs a BG3 camp scene with a Genshin Impact errand. Write the same exchange twice and let the second narrator change its meaning.
+
 ---
 
 ## Interactive Generators (Free, No Sign-Up)
